@@ -1,0 +1,78 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*
+*.local
+
+# Node
+node_modules/
+.pnp*
+.pnpm-store/
+
+# VS Code / Editors
+.vscode/
+.history/
+.idea/
+*.iml
+
+# React Native / Metro / Expo
+.expo/
+.expo-shared/
+metro-cache/
+packager-*
+.expo/*
+
+# Android (generic)
+**/.gradle/
+**/.cxx/
+**/build/
+local.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Pods/
+ios/build/
+DerivedData/
+
+# Project-specific
+back-end/node_modules/
+back-end/.env
+back-end/uploads/
+
+goebuy/node_modules/
+goebuy/.env*
+goebuy/.expo/
+goebuy/.expo-shared/
+goebuy/metro-cache/
+
+goebuy/android/.gradle/
+goebuy/android/.cxx/
+goebuy/android/build/
+goebuy/android/app/build/
+
+goebuy/ios/Pods/
+goebuy/ios/build/
+
+# Bundles & outputs
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Misc
+.tmp/
+.temp/
+coverage/
+dist/
+.out/
